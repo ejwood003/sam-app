@@ -11,6 +11,8 @@
  * 
  */
 
+// Ethan Wood IS 531
+
 export const lambdaHandler = async (event, context) => {
     const response = {
       statusCode: 200,
